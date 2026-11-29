@@ -1,4 +1,4 @@
 Shopping list
 - milk
-- bread
+- rye bread
 - eggs
