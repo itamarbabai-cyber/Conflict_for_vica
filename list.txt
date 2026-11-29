@@ -1,4 +1,5 @@
 Shopping list
 - milk
+- rye bread
 - whole wheat bread
 - eggs
